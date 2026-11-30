@@ -20679,7 +20679,7 @@
                <person xml:id="tillich_person_id__3099">
                   <persName>Masaccio</persName>
                   <note type="bio">
-                     <p>Masaccio (21. Dezember 1401 – Juni 1428) begründete mit dem Trinitätsfresko in S. Maria Novella (Florenz) und den gemeinsam mit Masolino begonnenen Fresken der Brancacci-Kapelle die Frührenaissance, indem er Brunelleschis Zentralperspektive, eine einheitliche Lichtquelle und kraftvoll-plastische Figuren zu einer bisher unerreichten Wirklichkeitsschilderung verband. Seine monumentale, von Donatello inspirierte Körperauffassung und psychologische Gestik überwanden den „weichen Stil“ der Gotik und prägten die Malerei bis Michelangelo.</p>
+                     <p>Masaccio (21. Dezember 1401 – Juni 1428) begründete mit dem Trinitätsfresko in S. Maria Novella (Florenz) und den gemeinsam mit Masolino begonnenen Fresken der Brancacci-Kapelle die Frührenaissance, indem er Brunelleschis Zentralperspektive, eine einheitliche Lichtquelle und kraftvoll-plastische Figuren zu einer bisher unerreichten Wirklichkeitsschilderung verband. Seine monumentale, von Donatello inspirierte Körperauffassung und psychologische Gestik überwanden den „weichen Stil“ der Gotik und Piero della Francesca (c. 1415 – October 12, 1492) was an Italian painter and mathematician of the Early Renaissance. Following his training in Florence, he worked for various princely courts and created significant works, such as the fresco cycle "The Legend of the True Cross" in Arezzo. His painting is characterized by rigorous perspective, clear form, and a tranquil compositional order. In addition to his artistic pursuits, he authored influential treatises on geometry and perspective. die Malerei bis Michelangelo.</p>
                   </note>
                </person>
                <person xml:id="tillich_person_id__3100">
@@ -28782,6 +28782,23 @@
                <person xml:id="tillich_person_id__6019">
                   <persName>Sauer, Hermann</persName>
                   <occupation>Schriftsteller</occupation>
+               </person>
+               <person xml:id="tillich_person_id__6020">
+                  <persName>Lugard, Frederick</persName>
+                  <birth>
+                     <date>1858-01-22</date>
+                     <settlement>
+                        <placeName>Madras</placeName>
+                     </settlement>
+                  </birth>
+                  <death>
+                     <date>1945-04-11</date>
+                     <settlement>
+                        <placeName>Abinger (England)</placeName>
+                     </settlement>
+                  </death>
+                  <occupation>Offizier, Kononialbeamter</occupation>
+                  <idno type="gnd">https://d-nb.info/gnd/117667412</idno>
                </person>
             </listPerson>
          </div>
