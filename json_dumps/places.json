@@ -10811,5 +10811,27 @@
     "latitude": "10.00000",
     "longitude": "8.00000",
     "wikidata_url": "https://www.wikidata.org/wiki/Q1033"
+  },
+  "2080": {
+    "id": 2080,
+    "order": "1169.00000000000000000000",
+    "name": "Lagos",
+    "tillich_id": "tillich_place_id__2080",
+    "geonames_url": "https://www.geonames.org/2332459/",
+    "Working Notes": "",
+    "latitude": "6.45407",
+    "longitude": "3.39467",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q8673"
+  },
+  "2081": {
+    "id": 2081,
+    "order": "1170.00000000000000000000",
+    "name": "Warri",
+    "tillich_id": "tillich_place_id__2081",
+    "geonames_url": "https://www.geonames.org/2319133/",
+    "Working Notes": "",
+    "latitude": "5.51737",
+    "longitude": "5.75006",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q574593"
   }
 }

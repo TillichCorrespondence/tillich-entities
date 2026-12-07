@@ -28800,6 +28800,37 @@
                   <occupation>Offizier, Kononialbeamter</occupation>
                   <idno type="gnd">https://d-nb.info/gnd/117667412</idno>
                </person>
+               <person xml:id="tillich_person_id__6021">
+                  <persName>Denton, N.C.</persName>
+                  <occupation>Resident of Benin-City, Nigeria</occupation>
+               </person>
+               <person xml:id="tillich_person_id__6022">
+                  <persName>Akenzua II.</persName>
+                  <birth>
+                     <date>1899</date>
+                  </birth>
+                  <death>
+                     <date>1978-06-11</date>
+                  </death>
+                  <occupation>Oba von Benin</occupation>
+               </person>
+               <person xml:id="tillich_person_id__6023">
+                  <persName>Bourdillon, Bernard Henry</persName>
+                  <birth>
+                     <date>1883-12-03</date>
+                     <settlement>
+                        <placeName>Tasmanien</placeName>
+                     </settlement>
+                  </birth>
+                  <death>
+                     <date>1948-02-16</date>
+                     <settlement>
+                        <placeName>Jersey</placeName>
+                     </settlement>
+                  </death>
+                  <occupation>Kolonialbeamter</occupation>
+                  <idno type="gnd">https://d-nb.info/gnd/118988786</idno>
+               </person>
             </listPerson>
          </div>
       </body>
