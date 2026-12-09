@@ -46,7 +46,10 @@
                   <idno type="gnd">{{ x.gnd_url }}</idno>
                   {% endif %}
                   {% if x.bio %}
-                  <note type="bio"><p>{{ x.bio }}</p></note>
+                  <note type="bio" xml:lang="de"><p>{{ x.bio }}</p></note>
+                  {% endif %}
+                  {% if x.bio_en %}
+                  <note type="bio" xml:lang="en"><p>{{ x.bio }}</p></note>
                   {% endif %}
                </person>
             {% endif %}{% endfor %}
