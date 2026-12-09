@@ -49,7 +49,7 @@
                   <note type="bio" xml:lang="de"><p>{{ x.bio }}</p></note>
                   {% endif %}
                   {% if x.bio_en %}
-                  <note type="bio" xml:lang="en"><p>{{ x.bio }}</p></note>
+                  <note type="bio" xml:lang="en"><p>{{ x.bio_en }}</p></note>
                   {% endif %}
                </person>
             {% endif %}{% endfor %}
