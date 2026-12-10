@@ -1,576 +1,576 @@
-Kay
-Bronxville
-Großjena
-Bar-le-Duc
-Glatz
-Bad Rassau a. d. Lahn
-Ancona
-Corsier-sur-Vevey
-Charlottenburg (Berlin)
-Öhringen
-Cammin in Pommern
-Zundert
-Bergen
-Sint-Amands
-Stornoway, Schottland
-Kaufbeuren
-Zschopau
-Waschingtion, D.C.
-Laon
-Polen, Ujście
-Anklam
-Nackenheim
-Stavenhagen
-Bad Vilbel
-Schlatt im Breisgau
-Pleskau
-Wartenburg (Ostpreußen)
-Frankfurt / Oder
-Vietlübbe
-Endenich
-Rengsdorf
-Port-Joinville
-Leichlingen (Rheinland)
-Frankfurt/Main
-Dornum
-Landsberg an der Warthe
-Klaipėda
-Alt-Järshagen
-Leonberg (Landkreis Böblingen)
-Coyoacán
-Wohlau
-Minden (Westf)
-Velbert
-Borby
-Wildhaus
-Sinsheim
-Krefeld
-Prien a. Chiemsee
-Lengerich (Kreis Steinfurt)
-Essen-Steele
-Bücken (Landkreis Nienburg/Weser)
-Posen
-Grabs
-Polen, Koźmin
-Beerfelden
-Hechingen
-Fréjus
-Argostolion
-Zierenberg
-Bad Traunstein
-Graz
-Ehrwald/Tirol
-Buttstädt-Mannstedt
-Fürth (Bayern)
-Palm Beach, Florida
-Herne
-Oldenswort
-Meran
-Radebeul
-Morcote
-Schwersenz
-Winterthur
+Moosburg a.d. Isar
+Linden (Hannover)
+Altwied
+Łódź
+Belsano
+Odenkirchen
+Wilmersdorf
+Colorado Springs
+Alexandrija
 Lamar, Mo.
-Zwickau
-Bischofshagen
+Alexandria
 Sangerhausen
-Maaseik
-Klein-Schmalkaden
-Riga
+Endenich
+Nackenheim
+Döberitz
+Falkenberg b. Berlin
+Hademarschen
+Hardegsen
+Barendorf (Lüneburg)
+Gmunden
+Lesum
+Roslyn Heights, NY
+Cosenza
+Altdamm
+Neckarau
 Los Angeles
-Schweriner Schloss
-Perosa Argentina
-Herrnhut
 Bardejov, Slowakei
-Schiltigheim
+Bad Münder- Eimbeckhausen
+Ludwigshafen am Rhein
+Kunzewo (Moskau)
+Alzano Lombardo
+Wiedikon
+Oberhausen
+Konstanz
+Elsfleth
+Oberfischbach (Großerlach)
+Lissa
+Zangberg, Bayerin
+Waschington, D.C.
+Gefallen bei Courcelette
+Öhringen
+Biebrich (Wiesbaden)
+Pieve di Cadore
+Gauting
+Tartu
+Stamford, Conneticut
+Treffurt
+Maaseik
+Amasya
+Elgershausen
+Columbia, Ohio
+Wallhalben
+Lomonossow
+Rod an der Weil
+Gehrenrode a. H.
+South Haven
+Bernstadt an der Weide
+Altaussee
+Lititz, Pennsylvania
+Horn (Hamburg)
+Jersey
+Puderbach
+Buttstädt-Mannstedt
+Posen
+Wald b. Solingen
+Wolkenburg-Kaufungen
+Wartenburg (Ostpreußen)
+Mönkeberg
+Rötingdorf bei Werther
+Washington, DC
+Dublin
+Tarsos
+Wecklau (Ostpreußen)
+Schopfheim
+Jasnaja Poljana
+Fürth
+Chicago, Illinois, USA
+Bahia, Brasilien
+Brackwede
+Ahrenshoop, Vorpommern
+Linz
+Dornum
+Bergen
+Freystadt (Niederschlesien)
+Brasilien, São Paulo
+Perleberg
+Polen, Ujście
+Langeoog
+St. Joseph Township, Berrien, Michigan, United States
+Hendaye
+Frankfurt (Oder)
+Bad Soden im Taunus
+Reval, Estland
+Cambridge
+Kalbe (Milde)
+Sint-Amands
+Eisleben
+Förderstedt
+Uentrop (Kreis Unna)
+Hausen (Waldbrunn, Westerwald)
+Vietlübbe
+Berlin Wilmersorf
+Lemberg
+Buenos Aires
+Lübbecke
+Oldenburg
+Rheydt
+Freudenstadt im Schwarzwald
+Gräfelfing
+Passugg-Araschgen
+Drogobytsch
+Kilchberg
+Aarhus
+Bad Ragaz
+New Rochelle, NY
+Deutz
+Waschingtion, D.C.
+Speyer
+New York
+Großjena
+Prietzen
+Sankt Gallen
+Mopsuestia
+Perosa Argentina
+Landsberg an der Warthe
+Linnich
+Essen-Steele
+Lüttich
+Rengsdorf
+Ndola
+Peine
+Wiederau (Rochlitz)
+Markowice (Powiat Mogileński)
+Stamford, Conn.
+Zwickau
+Wald-Michelbach
+Heidelberg
+Weener
+Kirchhain
+Meran
+Hadersdorf-Weidlingau
+Oldenswort
+Teschendorf (Hinterpommern)
+Le Pallet
+Lauenhagen
+Bad Rassau a. d. Lahn
+Madrid
+Stadthagen
+Brasilien, Curitiba
+Lauterbach (Hessen)
+Klaipėda
+Reichenbach im Vogtland
+Marburg/Lahn
+Uetze-Obershagen
+Alt-Rahlstedt
+Steinigtwolmsdorf
+Karthago
+Dachtel
+Ruit
+Reichenbach (Lautertal)
+Schwiggerow
+Milet
+Pforzheim
+Rotenburg a. d. Fulda
+Würzburg
+Helmstedt
+Boise
+Sinsheim
+Liegnitz
+Bielawa
+Heilsbronn
+Friedenau (Berlin)
+Wittnau (Breisgau-Hochschwarzwald)
+Schmalenbeck
+Hörde
+Iowa City
+Königstein im Taunus
+Madras
+Allenberg bei Wehlau
+Oświęcim
+Grüningen (Landkreis Gießen)
+Bielefeld-Bethel
+Petrópolis
+Conches-en-Ouche
+Schlatt im Breisgau
+Barzwitz (Barzowice)
+(wohl) Görlitz
+Eichwerder bei Stettin
+Beverungen
+Oberholzheim
+Annapolis
+Weinsberg
+Fahrenbach
+Chełmno
+Icking
+Mailand
 Abinger (England)
+Briesen (Prov. Posen)
+Halle(Saale)
+Zerbst/Anhalt
+Rochefort (Charente-Maritime)
+Nenagh
+Zwötzen / Reuß
+Müritzsee
+West-Berlin
+Berlin-Grunewald
+Słupiec
+Franfurt a. Main
+Klein-Schmalkaden
+Bach Kreuznach
+East Hampton, NY
+Wannefeld
+Kufa
+Mühlheim an der Ruhr
+Farnham
+Borgfelde (Mecklenburg)
+Szamocin
+Herrnhut-Rennersdorf
+Burgdorf b. Goslar
+Zundert
+Gadderbaum
+Hrušovany nad Jevišovkou
+Neuenstadt am Kocher
+Osten (Cuxhaven)
+Kaufbeuren
+Bad Langensalza
+Dolzig (Niederlausitz)
+Grabs
+Bad Tölz
+Prien a. Chiemsee
+Wohlau
+Morcote
+Schieder
+Ixelles
+Castello Roccasecca
+Troy, New York
+Annaberg (Erzgebirge)
+Ilsenburg
+Dobberphul
+Stuttgart-Stammheim
+Naumburg (Saale)
+Finkenwerder
+Hünfeld
+Tetenbüll
+Sensburg
+Port-Joinville
+Berkely, USA
+Cambridge, Mass.
+Kansas City, Mo.
+Kappel am Albis
+Rebelow
+Gries (Bozen)
+Schweriner Schloss
+Corsier-sur-Vevey
+Tecklenburg
+Langendiebach
+Herne
+Cauchy-à-la-Tour
+Finsterwalde
+Wörrstadt
+Waltrop
+Denham
+Preußisch Holland
+Waldbröl
+La Crosse, Wis.
+St. Petersburg
+Priverno-Fossanova
+Chislehurst
+Bethlehem (Pennsylvania)
+Diez
+Herrnhut
+Saalfeld/Saale
+Neunkirchen (Neckar-Odenwald-Kreis)
+Bad Honnef
+Königsberg (Preußen)
+Mulki
+Haiger b. Wiesbaden
+Kranz (Posen)
+Altenburg (Thüringen)
+Chalkide
+Kent
+Leichlingen (Rheinland)
+Lutterworth
+Gefallen bei Steenstraate
+Stonsdorf
+Stavenhagen
+Husum (Kreis Nordfriesland)
+Moers
+Philadelphia
+Ehrwald/Tirol
+Melkow
+Berlin-Steglitz
+Kairo
+Kempen (Kreis Viersen)
+Bad Muskau
+Bramsche-Engter
+Tacken
+Stagira
+Berlin, Deutschland
+Cammin in Pommern
+Bar-le-Duc
+Wannsee (Ort)
+Hohenhorn
+Preußisch Oldendorf
+Govelin
+Wildhaus
+Groß Rietz
+Ockham
+Glatz (Schlesien)
+Vögisheim
+Barmen
+Perugia
+Kisielice (Ermland-Masuren)
+Málaga
+Grave
+Hiltrup
+Bad Brückenau
+Duisburg
+Polen, Koźmin
+New Haven
+Berlin (West)
+Radmeritz
+Veltheim
+Stenness (Orkney)
+Carmel-by-the-Sea, Calif.
+Breitscheid bei Ratingen
+Freiburg in Schlesien
+Ramsgate
+Zierenberg
+Kloster Lehnin- Lehnin
+Münster (Westf)
+Traben-Trarbach
+Ballenstedt
+Maur
+York
+Chorasan
+Idstedt
+Starzeddel, Niederschlesien (heute Polen)
+Hamburg-Hamm
+Bayreuth
+Plau
+Dieppe
+Laon
+Kreuznach
+Groß-Lichterfelde
+Bad Traunstein
+Königsberg in Pr.
+Murnau a. Staffelsee
+Selke-Aue-Wedderstedt
+Raudnitz an der Elbe
+Langfuhr
+Berlin-Johannisthal
+Nakło nad Notecia̜
+Kiew
+Bad Godesberg
+Zwolle
+Tel Aviv-Jaffa
+Müllheim
+Ferndorf
+Marienwerder
+Windischleuba
+Rudolfsheim
+Zwischen Ausacker und Husby
+Bagdad
+Schloß Doorn (Holland)
+Heusden (Nordbrabant)
+Halle / Saale
+Dover, Del.
+Langenstein b. Halberstadt
+Anklam
+Meggen (Kanton Luzern)
+Norderney
+Wallefeld
+Leonberg (Landkreis Böblingen)
+Oldenburg (Oldenburg)
+Ramsen (Schaffhausen)
+Frankfurt/Oder
+Emden
+Brandenburg an der Havel
+Jüterbog
+Dornach
+Sankt Petersburg
+Biskupiec (Nowe Miasto Lubawskie)
+Gori (Šida K̕art̕li)
+Bronxville
+Klein Flottbek
+Nordstetten (Horb am Neckar)
+New York, NY
+Granada
+Chicago, Ill.
+Alt Schwerin
+Stove
+Planegg
+Worms
+Ansbach
+Hottingen (Zürich)
+Berlin-Dahlem
+Beerfelden
+Karolin (Zwoleń)
+Bingen
+Domnau (Ostpreußen)
+Perlin
+Starzeddel
+Radebeul
+New Rochelle, New York
+Marburg
+Nellingen
+Görlitz
+Alt-Schadow
+Hameln
+Ancona
+Küssnacht am Rigi
+Dorlisheim
+Butschatsch
+Signy-l'Abbaye
+Lausanne
+Krefeld
+Neuruppin
+Alt-Seidenberg
+Züllchow b. Stettin
+Canterbury
+Nantes
+Babylon
+Hinte
+Beverly Hills, Calif.
+Nottingham
+Friedersdorf (Spree)
+Zschopau
+Coca (Provinz Segovia)
+Pella (Nordgriechenland)
+Heiligengrabe
+Locarno
+Stettin
+Holzwickede-Opherdicke
+Lichterfelde (Berlin)
+Schwarzach im Pongau
+Sprockhövel-Herzkamp
+Wilhelmshaven
+Cusset
+Schwersenz
+Rammenau
+Boston, Mass.
+Saint Louis, Mo.
+Schönhausen (Elbe)
+Mittweida
+Schreibendorf, Schlesien
+Löhne-Gohfeld
+Zagreb
+Quincy, Adams, Illinois, United States
+Auvers-sur-Oise
+Graz
+Reval
+Bischofshagen
+Dorpat
+Witebsk
+Waiblingen
+Hohenstaufen
+Froeschwiller
+Argostolion
+Cissna Park
+Bad Berleburg- Diedenshausen
+Bentwisch
+Herford
+Brooklyn
+Ottobrunn
+Tornow
+Antiochia (Orontes)
+Bunde
+Opherdicke
+Horn b. Hamburg
+Velbert
+Wevelinghoven
+Sundhausen
 Großbothen
+Mülheim an der Ruhr
+Aschbach b. Bamberg
+Steinheim-Kleinbottwar
+Eningen unter Achalm
+Antwerpen
+München-Obermenzing
+Freiburg im Breisgau
+Schiltigheim
+Brügge
+Bücken (Landkreis Nienburg/Weser)
+Frankfurt / Oder
+Ferrol
+Frankfurt a.M.
+Krakeln
+Newton (Kansas)
+Bad Vilbel
+Wuppertal-Barmen
+Hirzel
+Frankfurt/Main
+Einbeck-Greene
+Charlottenburg (Berlin)
+Ludwigsburg
+Coyoacán
+Kay
+Kampen (Sylt)
+Archangel'skoe (Krasnogorsk)
+Stornoway, Schottland
+Fréjus
+Bad Honnef- Rhöndorf (Rhein)
+Madison, New Hampshire
+Exeter
+Pilsen
+Schwerin- Neu Zippendorf
+Mark (Hamm)
+St. Johann,Saarbrücken
+Gorodenka (Oblast Iwano-Frankiwsk)
+Eutin
+Langenburg
+Pleskau
+Bad Dürrheim
+Edderitz
+Würzurg
+Alt-Järshagen
+Lengerich (Kreis Steinfurt)
+Friedelsheim
+Winterthur
+Düsseldorf-Oberkassel
+Großkrausnigk
+Nehren (Landkreis Tübingen)
+Flensburg
+Elten
+Friedrichstadt (Schleswig Holstein)
+Ernstthal
+Tiefenort
+Haarlem
+Lauingen (Donau)
+Ebenhausen (Schäftlarn)
+Bernau b. Berlin
+Valencia
+Tours
+Marienburg (Westpreußen, Region)
+Randolph, New Hampshire
+Leuthen (Drebkau)
+Lipnice nad Sázavou
 Heiligenberg (Bodenseekreis)
 Harburg (Elbe)
-Málaga
-Rammenau
-Bunde
-Marienburg (Westpreußen, Region)
-Lissa
-Hoppegarten-Münchehofe
-Radmeritz
-Breitscheid bei Ratingen
-Antwerpen
-Horn b. Hamburg
-Gunzenhausen
-Wannefeld
-York
-Zwolle
-Königsberg in Pr.
-Jasnaja Poljana
-Kunzewo (Moskau)
-Bach Kreuznach
-Karthago
-Boppard
-South Haven
-Kappel am Albis
-Waschington, D.C.
-Wannsee (Ort)
-Meggen (Kanton Luzern)
-Neuenstadt am Kocher
-Babylon
-Melkow
-Lemberg
-Dorlisheim
-Liegnitz
-Cissna Park
-Langeoog
-Hameln
-Steinigtwolmsdorf
-Cosenza
-Ramsen (Schaffhausen)
-Princeton, NJ
-Heidelberg
-Moosburg a.d. Isar
-New Haven
-Lübbecke
-Hademarschen
-Columbia, Ohio
-Dobberphul
-Marburg
-Alt Schwerin
-Chicago, Ill.
-Boise
-Ruit
-Königsberg (Preußen)
-Eningen unter Achalm
-Alt-Rahlstedt
-Perugia
-Vögisheim
-Wilhelmshaven
-Schwiggerow
-Hohenstaufen
-Tornow
-Franfurt a. Main
-Frankfurt a.M.
-Bad Ragaz
-Hünfeld
-Stadthagen
-Brackwede
-West-Berlin
-Wecklau (Ostpreußen)
-Garmisch-Patenkirchen
-Ballenstedt
-Bad Münder- Eimbeckhausen
-Kairo
-Dublin
-Haunstetten
-Murnau a. Staffelsee
-Kempen (Kreis Viersen)
-New York, NY
-Plau
-Pforzheim
-Bad Honnef- Rhöndorf (Rhein)
-Exeter
-Gorodenka (Oblast Iwano-Frankiwsk)
-Helmstedt
-Domnau (Ostpreußen)
-Königstein im Taunus
-Kalbe (Milde)
-Wald b. Solingen
-Friedersdorf (Spree)
-Alzano Lombardo
-Brasilien, São Paulo
-Stonsdorf
-Lomonossow
-Ernstthal
-München-Obermenzing
-Altaussee
-Herrnhut-Rennersdorf
-Nordstetten (Horb am Neckar)
-Ansbach
-Sensburg
-Fürth
-Bethlehem (Pennsylvania)
-Chorasan
-Wörrstadt
-Bad Tölz
-Chicago, Illinois, USA
-Groß-Lichterfelde
-Oldenburg
-Gefallen bei Steenstraate
-Wallhalben
-La Crosse, Wis.
-Brandenburg an der Havel
-Gori (Šida K̕art̕li)
-Signy-l'Abbaye
-Hörde
-Farnham
-Alexandrija
-Madison, New Hampshire
-Heiligengrabe
-Bad Dürrheim
-Kansas City, Mo.
-Thundorf i. UFr.
-Grüningen (Landkreis Gießen)
-Milet
-Sundhausen
-Troy, New York
-Nehren (Landkreis Tübingen)
-Fahrenbach
-Horn (Hamburg)
-Hausen (Waldbrunn, Westerwald)
-Lüttich
-Bad Godesberg
-Bahia, Brasilien
-Eutin
-Mönkeberg
-Bad Brückenau
-Grave
-Bad Honnef
-Pella (Nordgriechenland)
-New Rochelle, NY
-Opherdicke
-Cambridge, Mass.
-Cincinnatti, Ohio
-Würzurg
-Tetenbüll
-Saint-Marcel (Chalon-sur-Saône)
-East Hampton, NY
-Barzwitz (Barzowice)
-Halle(Saale)
-Chalkide
-Wolkenburg-Kaufungen
-Witebsk
-Mailand
-Szamocin
-Kranz (Posen)
-Perleberg
-Hottingen (Zürich)
-Waiblingen
-Chełmno
-Naumburg (Saale)
-Gehrenrode a. H.
-Priverno-Fossanova
-Granada
-Müllheim
-Linnich
-Icking
-Bad Soden im Taunus
-Ottobrunn
-Wittnau (Breisgau-Hochschwarzwald)
-Elgershausen
-Hrušovany nad Jevišovkou
-Rotenburg a. d. Fulda
-Tiefenort
-Freudenstadt im Schwarzwald
-Weinsberg
-Zwötzen / Reuß
-Biebrich (Wiesbaden)
-Lauingen (Donau)
-Kirchhain
-Butschatsch
-Dachtel
-Linz
-Freiburg im Breisgau
-Finkenwerder
-Wallefeld
-Preußisch Holland
-Ramsgate
-Buenos Aires
-Madras
-Mark (Hamm)
-Lichterfelde (Berlin)
-Ebenhausen (Schäftlarn)
-Reichenbach im Vogtland
-Konstanz
-Randolph, New Hampshire
-Cauchy-à-la-Tour
-Nenagh
-Dieppe
-Duisburg
-Aarhus
-Haarlem
-Förderstedt
-Schwerin- Neu Zippendorf
-Küssnacht am Rigi
-Barendorf (Lüneburg)
-Stagira
-Altwied
-Boston, Mass.
-Hendaye
-Friedenau (Berlin)
-Dölzig
-Barmen
-Nova Friburgo, Brasilien
-Moers
-Zwischen Ausacker und Husby
-Weener
-Bielefeld-Bethel
-Oldenburg (Oldenburg)
-Carmel-by-the-Sea, Calif.
-Zagreb
-Langenstein b. Halberstadt
-Freiburg in Schlesien
-Schwarzach im Pongau
-Wiederau (Rochlitz)
-Iowa City
-Madrid
-Schopfheim
-Halle / Saale
-Marburg/Lahn
-Puderbach
-Lauterbach (Hessen)
-Rochefort (Charente-Maritime)
-Leuthen (Drebkau)
-Alexandria
-Starzeddel, Niederschlesien (heute Polen)
-Lipnice nad Sázavou
-Ludwigsburg
-Annapolis
-Heilsbronn
-Alt-Schadow
-Ludwigshafen am Rhein
-Traben-Trarbach
-Ockham
-Kleve
-Briesen (Prov. Posen)
-Castello Roccasecca
-Dornach
-Berlin (West)
-Haiger b. Wiesbaden
-Preußisch Oldendorf
-Ferndorf
-Stenness (Orkney)
-Stove
-Flensburg
-Neunkirchen (Neckar-Odenwald-Kreis)
-Reval
-Cambridge
-Locarno
-Beverly Hills, Calif.
-Tecklenburg
-Finsterwalde
-Gmunden
-Selke-Aue-Wedderstedt
-Gadderbaum
-Ixelles
-Bramsche-Engter
-Belsano
-Würzburg
-Freystadt (Niederschlesien)
-Prietzen
-Berlin Wilmersorf
-Waltrop
-Frankfurt/Oder
-Gries (Bozen)
-Ronsdorf
-Idstedt
-Waldbröl
-Starzeddel
-Pieszyce
-Großkrausnigk
-Saint Louis, Mo.
-Edderitz
-Newton (Kansas)
-Nakło nad Notecia̜
-Rebelow
-Bad Langensalza
-Passugg-Araschgen
-Nottingham
-Deutz
-Reichenbach (Lautertal)
-Antiochia (Orontes)
-Hardegsen
-Eschershausen
-St. Johann,Saarbrücken
-Reval, Estland
-Bad Muskau
-Allenberg bei Wehlau
-Planegg
-Lititz, Pennsylvania
-Wuppertal-Barmen
-Bielawa
-Görlitz
-Windischleuba
-Le Pallet
-Altdamm
-Kloster Lehnin- Lehnin
-Mühlheim an der Ruhr
-Alt-Seidenberg
-Kilchberg
-Pilsen
-Coca (Provinz Segovia)
-Husum (Kreis Nordfriesland)
-Schmalenbeck
-Bayreuth
-Osten (Cuxhaven)
-Dover, Del.
-Beverungen
-Friedelsheim
-Mittweida
-St. Joseph Township, Berrien, Michigan, United States
-Lutterworth
-Ahrenshoop, Vorpommern
-Bernstadt an der Weide
-Tacken
-Neuruppin
-Gauting
-Elsfleth
-Cusset
-Brooklyn
-St. Petersburg
-Sankt Gallen
-Tartu
-Einbeck-Greene
-Kent
-Elten
-Kampen (Sylt)
-Zangberg, Bayerin
-Düsseldorf-Oberkassel
-Löhne-Gohfeld
-Müritzsee
-Perlin
-Brasilien, Curitiba
-Jüterbog
-Königsberg
-Kiew
-Bentwisch
-Diez
-Berlin-Dahlem
-Schreibendorf, Schlesien
-Berlin-Steglitz
-Lauenhagen
-Münster (Westf)
-Canterbury
-Peine
-Amasya
-Groß Rietz
-Conches-en-Ouche
-Züllchow b. Stettin
-Steinheim-Kleinbottwar
-Rod an der Weil
-Maur
-Hinte
-Friedrichstadt (Schleswig Holstein)
-Marienwerder
-Biskupiec (Nowe Miasto Lubawskie)
-Zakynthos (Stadt)
-Froeschwiller
-Lausanne
-Annaberg (Erzgebirge)
-Uentrop (Kreis Unna)
-Stamford, Conneticut
-Langenburg
-Frankfurt (Oder)
-Treffurt
-Saalfeld/Saale
-(wohl) Görlitz
-Bad Berleburg- Diedenshausen
-Gefallen bei Courcelette
-Oberhausen
-Herford
-Stücken
-Kufa
-Bagdad
-Neckarau
-Danzig
-Berlin-Johannisthal
-Speyer
-Buschlag
-Govelin
-Petrópolis
-Roslyn Heights, NY
-Pieve di Cadore
-Hirzel
-New York
-Döberitz
-Holzwickede-Opherdicke
-Gräfelfing
-Rudolfsheim
-Wevelinghoven
-Glatz (Schlesien)
-Klein Flottbek
-Markowice (Powiat Mogileński)
-Odenkirchen
-Veltheim
-Rheydt
-Archangel'skoe (Krasnogorsk)
-Tel Aviv-Jaffa
-Lev Tolstoj
-Colorado Springs
-Tasmanien
-Ilsenburg
-Raudnitz an der Elbe
-Valencia
-Mopsuestia
-Schieder
-Jersey
-New Rochelle, New York
-Brügge
-Padua
-Dolzig (Niederlausitz)
-Langfuhr
-Auvers-sur-Oise
-Quincy, Adams, Illinois, United States
-Tarsos
-Mülhausen
-Mulki
-Emden
-Falkenberg b. Berlin
 Alsfeld
-Uetze-Obershagen
-Sankt Petersburg
-Bingen
-Lesum
-Berlin, Deutschland
-Hamburg-Hamm
-Bocket b. Heinsberg
-Oberholzheim
-Słupiec
-Mülheim an der Ruhr
-Walenstadt
-Wiedikon
-Washington, DC
-Berlin-Grunewald
-Denham
-Ndola
-Philadelphia
-Chislehurst
-Łódź
-Norderney
-Ames, Iowa
-Schönhausen (Elbe)
-Zerbst/Anhalt
-Stamford, Conn.
-Borgfelde (Mecklenburg)
-Sprockhövel-Herzkamp
-Hadersdorf-Weidlingau
-Berkely, USA
-Linden (Hannover)
-Eichwerder bei Stettin
-Rötingdorf bei Werther
-Karolin (Zwoleń)
-Heusden (Nordbrabant)
-Hohenhorn
-Stuttgart-Stammheim
-Nantes
-Eisleben
-Oberfischbach (Großerlach)
-Kreuznach
 Graben
-Tours
-Langendiebach
-Altenburg (Thüringen)
-Ferrol
-Oświęcim
-Bernau b. Berlin
-Hiltrup
-Burgdorf b. Goslar
-Stettin
-Wilmersdorf
-Wald-Michelbach
-Teschendorf (Hinterpommern)
-Dorpat
-Schloß Doorn (Holland)
-Worms
-Kisielice (Ermland-Masuren)
-Nellingen
-Drogobytsch
-Krakeln
-Aschbach b. Bamberg
+Königsberg
+Haunstetten
+Minden (Westf)
+Hechingen
+Ames, Iowa
+Princeton, NJ
+Borby
+Stücken
+Boppard
+Padua
+Tasmanien
+Ronsdorf
+Hoppegarten-Münchehofe
+Bocket b. Heinsberg
+Dölzig
+Lev Tolstoj
+Palm Beach, Florida
+Cincinnatti, Ohio
+Kleve
+Zakynthos (Stadt)
+Pieszyce
+Glatz
+Garmisch-Patenkirchen
+Gunzenhausen
+Walenstadt
+Riga
+Danzig
+Thundorf i. UFr.
+Buschlag
+Mülhausen
+Eschershausen
+Saint-Marcel (Chalon-sur-Saône)
+Fürth (Bayern)
+Nova Friburgo, Brasilien
