@@ -32028,6 +32028,60 @@ Martin Heidegger (September 26, 1889 – May 26, 1976) was a German philosopher.
                   <occupation>Kolonialbeamter</occupation>
                   <idno type="gnd">https://d-nb.info/gnd/118988786</idno>
                </person>
+               <person xml:id="tillich_person_id__6024">
+                  <persName>Stepun, ?</persName>
+               </person>
+               <person xml:id="tillich_person_id__6025">
+                  <persName>Rohn, Arthur</persName>
+                  <birth>
+                     <date>1878-04-01</date>
+                     <settlement>
+                        <placeName key="#tillich_place_id__707">Genf</placeName>
+                     </settlement>
+                  </birth>
+                  <death>
+                     <date>1956-10-03</date>
+                     <settlement>
+                        <placeName key="#tillich_place_id__480">Zürich</placeName>
+                     </settlement>
+                  </death>
+                  <occupation>Bauingenieur, Hochschullehrer</occupation>
+                  <idno type="gnd">https://d-nb.info/gnd/1055257632</idno>
+               </person>
+               <person xml:id="tillich_person_id__6026">
+                  <persName>Huber, Max</persName>
+                  <birth>
+                     <date>1874-12-28</date>
+                     <settlement>
+                        <placeName key="#tillich_place_id__480">Zürich</placeName>
+                     </settlement>
+                  </birth>
+                  <death>
+                     <date>1960-01-01</date>
+                     <settlement>
+                        <placeName key="#tillich_place_id__480">Zürich</placeName>
+                     </settlement>
+                  </death>
+                  <occupation>Jurist, Diplomat</occupation>
+                  <idno type="gnd">https://d-nb.info/gnd/118707493</idno>
+               </person>
+               <person xml:id="tillich_person_id__6027">
+                  <persName>Roessler, Rudolf</persName>
+                  <birth>
+                     <date>1897-11-22</date>
+                     <settlement>
+                        <placeName>Kaufbeuren</placeName>
+                     </settlement>
+                  </birth>
+                  <death>
+                     <date>1958-12-11</date>
+                     <settlement>
+                        <placeName>Kriens</placeName>
+                     </settlement>
+                  </death>
+                  <occupation>Schriftsteller, Widerstandskämpfer</occupation>
+                  <idno type="gnd">https://d-nb.info/gnd/116595817</idno>
+               </person>
             </listPerson>
          </div>
       </body>

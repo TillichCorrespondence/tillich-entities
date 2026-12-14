@@ -10833,5 +10833,38 @@
     "latitude": "5.51737",
     "longitude": "5.75006",
     "wikidata_url": "https://www.wikidata.org/wiki/Q574593"
+  },
+  "2082": {
+    "id": 2082,
+    "order": "1171.00000000000000000000",
+    "name": "Lake Placid",
+    "tillich_id": "tillich_place_id__2082",
+    "geonames_url": "https://www.geonames.org/5123831/",
+    "Working Notes": "",
+    "latitude": "44.27962",
+    "longitude": "-73.98198",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q192700"
+  },
+  "2083": {
+    "id": 2083,
+    "order": "1172.00000000000000000000",
+    "name": "Lettland",
+    "tillich_id": "tillich_place_id__2083",
+    "geonames_url": "https://www.geonames.org/458258/",
+    "Working Notes": "",
+    "latitude": "57.00000",
+    "longitude": "25.00000",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q211"
+  },
+  "2084": {
+    "id": 2084,
+    "order": "1173.00000000000000000000",
+    "name": "Estland",
+    "tillich_id": "tillich_place_id__2084",
+    "geonames_url": "https://www.geonames.org/453733/",
+    "Working Notes": "",
+    "latitude": "59.00000",
+    "longitude": "26.00000",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q191"
   }
 }

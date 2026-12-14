@@ -7470,6 +7470,30 @@
                   <idno type="geonames">https://sws.geonames.org/2319133/</idno>
                   <idno type="wikidata">http://www.wikidata.org/entity/Q574593</idno>
                </place>
+               <place xml:id="tillich_place_id__2082">
+                  <placeName>Lake Placid</placeName>
+                  <location type="coords">
+                     <geo>44.27962 -73.98198</geo>
+                  </location>
+                  <idno type="geonames">https://sws.geonames.org/5123831/</idno>
+                  <idno type="wikidata">http://www.wikidata.org/entity/Q192700</idno>
+               </place>
+               <place xml:id="tillich_place_id__2083">
+                  <placeName>Lettland</placeName>
+                  <location type="coords">
+                     <geo>57.00000 25.00000</geo>
+                  </location>
+                  <idno type="geonames">https://sws.geonames.org/458258/</idno>
+                  <idno type="wikidata">http://www.wikidata.org/entity/Q211</idno>
+               </place>
+               <place xml:id="tillich_place_id__2084">
+                  <placeName>Estland</placeName>
+                  <location type="coords">
+                     <geo>59.00000 26.00000</geo>
+                  </location>
+                  <idno type="geonames">https://sws.geonames.org/453733/</idno>
+                  <idno type="wikidata">http://www.wikidata.org/entity/Q191</idno>
+               </place>
             </listPlace>
          </div>
       </body>
